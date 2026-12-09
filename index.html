@@ -149,8 +149,8 @@ input,textarea{border-radius:10px}
 </head>
 <body>
 <header><div class="wrap">
-<a class="logo" href="#top"><img src="images/logo.png" alt="S S Engineers"></a>
-<nav><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our work</a><a href="#customers">Customers</a><a class="call" href="tel:+919657914422">Call<span class="n"> +91 96579 14422</span></a></nav>
+<a class="logo" href="#top"><img data-site="logo" src="images/logo.png" alt="S S Engineers"></a>
+<nav><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our work</a><a href="#customers">Customers</a><a class="call" data-tel href="tel:+919657914422">Call us<span class="n" data-num></span></a></nav>
 </div></header>
 
 <main id="top">
@@ -160,12 +160,12 @@ input,textarea{border-radius:10px}
 <h1>Precision machined components, dies, moulds and fixtures.</h1>
 <p>A full-time manufacturing company in Bhosari, Pune, with engineering and design, production and technical support under one roof. Making parts to customer drawings since 2016.</p>
 <div class="cta"><a class="btn" href="#enquiry">Get a quote</a><a class="btn wa" id="waHero" href="#">Chat on WhatsApp</a></div>
-<div class="trust"><img src="images/tuv.png" alt="TÜV Austria"><span>TÜV Austria certified</span></div>
+<div class="trust"><img data-site="tuv" src="images/tuv.png" alt="TÜV Austria"><span>TÜV Austria certified</span></div>
 </div>
 <div class="collage">
-<img class="c1" src="images/hero-1.jpg" alt="VMC cutting tool machining with coolant">
-<img class="c2" src="images/hero-2.jpg" alt="Machined aluminium enclosure">
-<img class="c3" src="images/hero-3.jpg" alt="Bored housings">
+<img data-site="hero1" class="c1" src="images/hero-1.jpg" alt="VMC cutting tool machining with coolant">
+<img data-site="hero2" class="c2" src="images/hero-2.jpg" alt="Machined aluminium enclosure">
+<img data-site="hero3" class="c3" src="images/hero-3.jpg" alt="Bored housings">
 <div class="chip">Since 2016<small>Bhosari, Pune</small></div>
 </div>
 </div>
@@ -184,7 +184,7 @@ input,textarea{border-radius:10px}
 <p class="quote">Our mission is to deliver high-precision components that exceed client expectations through technology, skilled craftsmanship and an unwavering commitment to quality and customer satisfaction.</p>
 </div>
 <div class="owner">
-<img src="images/owner.jpg" alt="Mr. Sandesh Waghule">
+<img data-site="owner" src="images/owner.jpg" alt="Mr. Sandesh Waghule">
 <div><b>Mr. Sandesh Waghule</b><small>Founder, Mechanical Engineer</small><p>Started the business at 19 while pursuing his diploma. Brings strong manufacturing expertise and drives growth through hands-on experience and strategic leadership.</p></div>
 </div>
 </div></section>
@@ -221,15 +221,15 @@ input,textarea{border-radius:10px}
 <div class="marq"><div class="mt" id="custTrack"></div></div></div>
 </div></section>
 
-<div class="band"><div class="wrap"><div><h2>Have a drawing? Send it to us.</h2><p>Share the part, material and quantity. We will come back with a quote.</p></div><div class="cta"><a class="btn light" href="#enquiry">Get a quote</a><a class="btn wa" href="tel:+919657914422">Call +91 96579 14422</a></div></div></div>
+<div class="band"><div class="wrap"><div><h2>Have a drawing? Send it to us.</h2><p>Share the part, material and quantity. We will come back with a quote.</p></div><div class="cta"><a class="btn light" href="#enquiry">Get a quote</a><a class="btn wa" data-tel href="tel:+919657914422">Call us<span data-num></span></a></div></div></div>
 <section id="enquiry"><div class="wrap two">
 <div>
 <h2>Send an enquiry</h2>
 <p class="lead">Tell us what you need and attach your drawing in the chat or email. We will reply with a quote.</p>
 <ul class="c">
-<li><b>Call</b><a href="tel:+919657914422">+91 96579 14422</a></li>
+<li><b>Call</b><a data-tel data-numlink href="tel:+919657914422">Call us</a></li>
 <li><b>WhatsApp</b><a href="#" id="waLink">Chat on WhatsApp</a></li>
-<li><b>Email</b><a href="mailto:ssengineersbhosari@gmail.com">ssengineersbhosari@gmail.com</a></li>
+<li><b>Email</b><a data-email data-show href="mailto:ssengineersbhosari@gmail.com">ssengineersbhosari@gmail.com</a></li>
 <li><b>Workshop</b>Plot No 111, FII Block, Pimpri Industrial Area, Bhosari, Pune 411018<br><a href="https://www.google.com/maps/search/?api=1&query=S+S+Engineers+Plot+111+FII+Block+Pimpri+Industrial+Area+Bhosari+Pune" target="_blank" rel="noopener">Open in Google Maps</a></li>
 </ul>
 </div>
@@ -261,6 +261,16 @@ function load(u){return fetch(u,{cache:"no-cache"}).then(function(r){return r.js
 function renderGal(id,u){load(u).then(function(d){var g=document.getElementById(id);(d.items||[]).forEach(function(it){var f=document.createElement("figure"),b=document.createElement("button"),i=document.createElement("img"),c=document.createElement("figcaption");b.type="button";i.src=it.image;i.alt=it.caption||"";i.loading="lazy";c.textContent=it.caption||"";b.appendChild(i);f.appendChild(b);f.appendChild(c);g.appendChild(f)})})}
 renderGal("galWork","data/work.json");renderGal("galShop","data/shop.json");
 load("data/customers.json").then(function(d){var tr=document.getElementById("custTrack");for(var k=0;k<2;k++)(d.items||[]).forEach(function(it){var v=document.createElement("div");if(it.logo){var i=document.createElement("img");i.src=it.logo;i.alt=it.name||"";v.appendChild(i)}else v.textContent=it.name;tr.appendChild(v)})});
+load("data/site.json").then(function(d){document.querySelectorAll("[data-site]").forEach(function(e){var v=d[e.getAttribute("data-site")];if(v)e.src=v})});
+load("data/settings.json").then(function(d){
+ var ph=String(d.phone||"").replace(/\D/g,""),wa=String(d.whatsapp||"").replace(/\D/g,"")||ph,em=String(d.email||"").trim(),show=d.show_number===true;
+ if(wa){WA=wa;base="https://wa.me/"+WA;["waHero","waLink","fab"].forEach(function(id){document.getElementById(id).href=base+"?text="+encodeURIComponent("Hi S S Engineers, I’d like a quote for a machined part.")})}
+ if(em){EMAIL=em;document.querySelectorAll("[data-email]").forEach(function(e){e.href="mailto:"+em;if(e.hasAttribute("data-show"))e.textContent=em})}
+ if(ph){var disp=(ph.length==12&&ph.slice(0,2)=="91")?"+91 "+ph.slice(2,7)+" "+ph.slice(7):"+"+ph;
+  document.querySelectorAll("[data-tel]").forEach(function(e){e.href="tel:+"+ph});
+  document.querySelectorAll("[data-num]").forEach(function(e){e.textContent=show?" "+disp:""});
+  document.querySelectorAll("[data-numlink]").forEach(function(e){e.textContent=show?disp:"Call us"})}
+});
 function text(){var f=document.getElementById("f"),v=function(n){return f.elements[n].value.trim()};
  if(!v("name")||!v("phone")){document.getElementById("msg").textContent="Please enter your name and phone number.";return null}
  document.getElementById("msg").textContent="";

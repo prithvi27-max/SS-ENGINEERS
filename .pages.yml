@@ -3,6 +3,26 @@ media:
   output: /images
   extensions: [jpg, jpeg, png, webp]
 content:
+  - name: settings
+    label: Contact details (phone, WhatsApp, email)
+    type: file
+    path: data/settings.json
+    fields:
+      - { name: phone, label: "Phone number for calls (with country code, e.g. 919657914422)", type: string }
+      - { name: whatsapp, label: "WhatsApp number (leave empty to use the phone number)", type: string, required: false }
+      - { name: email, label: Email address, type: string }
+      - { name: show_number, label: "Show the phone number on the website (off = visitors only see a Call us button)", type: boolean }
+  - name: site
+    label: Main site images (logo, top photos, owner)
+    type: file
+    path: data/site.json
+    fields:
+      - { name: hero1, label: "Top photo (big)", type: image }
+      - { name: hero2, label: "Top photo (small, left)", type: image }
+      - { name: hero3, label: "Top photo (small, bottom)", type: image }
+      - { name: owner, label: Owner photo, type: image }
+      - { name: logo, label: Company logo, type: image }
+      - { name: tuv, label: TÜV badge, type: image }
   - name: work
     label: Our work photos
     type: file

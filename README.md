@@ -1,36 +1,20 @@
-# S S Engineers website: setup steps
+# S S Engineers website: update steps
 
-## What is in this folder
-- index.html: the website
-- images/: all photos and the logo
-- data/: lists the admin panel edits (work photos, shop photos, customers)
-- .pages.yml: settings for the admin panel
+Contact details: open "Contact details" to change the phone, WhatsApp or email. Turn "Show the phone number" off and visitors only see a "Call us" button that dials the number, without the digits on screen.
 
-## 1. Put the files on GitHub (free)
-1. Create an account at github.com (use a business email).
-2. Click New repository. Name it ss-engineers-site. Choose Private. Create it.
-3. Click "uploading an existing file". Drag in everything from this folder (index.html, .pages.yml, the images and data folders). Click Commit changes.
-   Tip: .pages.yml starts with a dot and may be hidden on your computer. If you cannot see it, create it on GitHub with Add file > Create new file, name it .pages.yml, and paste the contents.
+Every photo on the site can be changed from the admin panel at app.pagescms.org (sign in with GitHub, open the ss-engineers-site repository):
+- Main site images: logo, the three top photos, owner photo, TÜV badge
+- Our work photos: add, delete, reorder, caption
+- Inside our shop photos: add, delete, reorder, caption
+- Customers: add or remove names, add a logo
 
-## 2. Publish the site on Cloudflare Pages (free)
-1. Sign up at dash.cloudflare.com.
-2. Workers & Pages > Create > Pages > Connect to Git. Pick the repository.
-3. Framework preset: None. Build command: leave empty. Output directory: leave empty (or /). Click Save and Deploy.
-4. You get a free address like ss-engineers.pages.dev. Every change saved on GitHub goes live in about a minute.
+Click Save. The website updates in about a minute.
 
-## 3. Connect the domain (ssengineer.com)
-1. Buy the domain from GoDaddy, BigRock or Namecheap (about Rs 800 to 1,200 a year).
-2. In Cloudflare Pages open the project > Custom domains > Set up a domain. Follow the DNS steps shown.
+## Photo tips
+Keep each photo under about 500 KB so the site stays fast. Free tool to shrink photos: squoosh.app.
 
-## 4. Admin panel for adding and deleting photos
-1. Go to app.pagescms.org and sign in with GitHub.
-2. Install it on the ss-engineers-site repository when asked.
-3. Open "Our work photos", "Inside our shop photos" or "Customers".
-4. Add a photo with a caption, delete one, or reorder them. Click Save. The website updates in about a minute.
-5. To give the owner his own login, add his GitHub username under the repository Settings > Collaborators.
-
-## 5. Business email (Outlook)
-Buy Microsoft 365 Business Basic, add ssengineer.com, then add the MX and TXT records Microsoft shows you in the Cloudflare DNS page. Create rohan-metha@ssengineer.com or any name you like.
+## Updating an existing site (what to do now)
+Upload the files from this folder to your GitHub repository, replacing the old ones: index.html, .pages.yml, README.md, and the data folder (new files: data/site.json and data/settings.json). The images folder can stay as it is.
 
 ## Not editable in the admin panel
-Phone number, WhatsApp number, email and address are in index.html. Ask for a change when needed.
+Address and text are in index.html.
