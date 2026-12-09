@@ -145,7 +145,13 @@ form{border-radius:20px;box-shadow:0 24px 44px -28px rgba(11,34,51,.5)}
 input,textarea{border-radius:10px}
 .call{white-space:nowrap}@media(min-width:900px) and (min-height:620px){#about,#services{min-height:calc(100vh - 62px);display:flex;flex-direction:column;justify-content:center}#about>.wrap,#services>.wrap{width:100%}}@media(max-width:520px){.call .n{display:none}.logo img{height:34px}}.flogo{height:34px;width:auto;filter:invert(1);margin-bottom:12px}
 @media(max-width:820px){.collage{height:380px}.c1{height:340px}.band{clip-path:polygon(0 0,100% 8%,100% 100%,0 100%)}}
-.mt div img{height:44px;width:auto;display:block}</style>
+.mt div img{height:44px;width:auto;display:block}header .wrap{height:auto;min-height:62px;padding-top:8px;padding-bottom:8px}
+.logo img{height:auto;width:auto;max-height:58px;max-width:220px}
+@media(max-width:520px){.logo img{max-height:46px;max-width:150px}}
+html{scroll-padding-top:calc(90px + env(safe-area-inset-top,0px))}
+@media(min-width:900px) and (min-height:620px){#about,#services{min-height:calc(100vh - 84px)}}
+.flogo{filter:none;background:#fff;padding:8px 12px;border-radius:12px;height:auto;max-height:64px;width:auto;max-width:240px}
+</style>
 </head>
 <body>
 <header><div class="wrap">
