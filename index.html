@@ -257,11 +257,12 @@ var base="https://wa.me/"+WA;
 var dlg=document.getElementById("dlg");
 document.addEventListener("click",function(e){var b=e.target.closest(".gal button");if(!b)return;var i=b.querySelector("img");dlg.querySelector("img").src=i.src;dlg.querySelector("img").alt=i.alt;dlg.showModal()});
 dlg.onclick=function(){dlg.close()};
+function fx(p){return String(p||"").replace(/^\/+/,"")}
 function load(u){return fetch(u,{cache:"no-cache"}).then(function(r){return r.json()}).catch(function(){return {items:[]}})}
-function renderGal(id,u){load(u).then(function(d){var g=document.getElementById(id);(d.items||[]).forEach(function(it){var f=document.createElement("figure"),b=document.createElement("button"),i=document.createElement("img"),c=document.createElement("figcaption");b.type="button";i.src=it.image;i.alt=it.caption||"";i.loading="lazy";c.textContent=it.caption||"";b.appendChild(i);f.appendChild(b);f.appendChild(c);g.appendChild(f)})})}
+function renderGal(id,u){load(u).then(function(d){var g=document.getElementById(id);(d.items||[]).forEach(function(it){var f=document.createElement("figure"),b=document.createElement("button"),i=document.createElement("img"),c=document.createElement("figcaption");b.type="button";i.src=fx(it.image);i.alt=it.caption||"";i.loading="lazy";c.textContent=it.caption||"";b.appendChild(i);f.appendChild(b);f.appendChild(c);g.appendChild(f)})})}
 renderGal("galWork","data/work.json");renderGal("galShop","data/shop.json");
-load("data/customers.json").then(function(d){var tr=document.getElementById("custTrack");for(var k=0;k<2;k++)(d.items||[]).forEach(function(it){var v=document.createElement("div");if(it.logo){var i=document.createElement("img");i.src=it.logo;i.alt=it.name||"";v.appendChild(i)}else v.textContent=it.name;tr.appendChild(v)})});
-load("data/site.json").then(function(d){document.querySelectorAll("[data-site]").forEach(function(e){var v=d[e.getAttribute("data-site")];if(v)e.src=v})});
+load("data/customers.json").then(function(d){var tr=document.getElementById("custTrack");for(var k=0;k<2;k++)(d.items||[]).forEach(function(it){var v=document.createElement("div");if(it.logo){var i=document.createElement("img");i.src=fx(it.logo);i.alt=it.name||"";v.appendChild(i)}else v.textContent=it.name;tr.appendChild(v)})});
+load("data/site.json").then(function(d){document.querySelectorAll("[data-site]").forEach(function(e){var v=d[e.getAttribute("data-site")];if(v)e.src=fx(v)})});
 load("data/settings.json").then(function(d){
  var ph=String(d.phone||"").replace(/\D/g,""),wa=String(d.whatsapp||"").replace(/\D/g,"")||ph,em=String(d.email||"").trim(),show=d.show_number===true;
  if(wa){WA=wa;base="https://wa.me/"+WA;["waHero","waLink","fab"].forEach(function(id){document.getElementById(id).href=base+"?text="+encodeURIComponent("Hi S S Engineers, I’d like a quote for a machined part.")})}
