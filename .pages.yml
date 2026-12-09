@@ -12,6 +12,7 @@ content:
       - { name: whatsapp, label: "WhatsApp number (leave empty to use the phone number)", type: string, required: false }
       - { name: email, label: Email address, type: string }
       - { name: show_number, label: "Show the phone number on the website (off = visitors only see a Call us button)", type: boolean }
+      - { name: logo_height, label: "Logo height in pixels (try 60 to 100)", type: number, required: false }
   - name: site
     label: Main site images (logo, top photos, owner)
     type: file
