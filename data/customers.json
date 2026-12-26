@@ -1,22 +1,28 @@
 {
   "items": [
     {
-      "name": "Kalyani Bharat Forge"
+      "name": "Kalyani Bharat Forge",
+      "logo": "/images/customers/bharat-forge.png"
     },
     {
-      "name": "CIE Automotive"
+      "name": "CIE Automotive",
+      "logo": "/images/customers/cie-automotive.png"
     },
     {
-      "name": "Premium"
+      "name": "Premium",
+      "logo": "/images/customers/premium.png"
     },
     {
-      "name": "Windals Precision Pvt. Ltd."
+      "name": "Windals Precision Pvt. Ltd.",
+      "logo": "/images/customers/windals.png"
     },
     {
-      "name": "Randack Fasteners India"
+      "name": "Randack Fasteners India",
+      "logo": "/images/customers/randack.png"
     },
     {
-      "name": "Kalyani"
+      "name": "Kalyani",
+      "logo": "/images/customers/kalyani.png"
     }
   ]
 }

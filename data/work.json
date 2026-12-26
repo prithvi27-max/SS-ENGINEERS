@@ -1,60 +1,534 @@
 {
   "items": [
     {
-      "image": "/images/work-01.jpg",
-      "caption": "Finned heat sink plate"
+      "image": "/images/work/milled-01.jpg",
+      "caption": "Milled block with counterbores",
+      "category": "Milled components"
     },
     {
-      "image": "/images/work-02.jpg",
-      "caption": "Finned plate with pocket"
+      "image": "/images/work/milled-02.jpg",
+      "caption": "Stepped mounting block",
+      "category": "Milled components"
     },
     {
-      "image": "/images/hero-2.jpg",
-      "caption": "Machined enclosure base"
+      "image": "/images/work/milled-03.jpg",
+      "caption": "Saddle plate",
+      "category": "Milled components"
     },
     {
-      "image": "/images/hero-3.jpg",
-      "caption": "Bored housings"
+      "image": "/images/work/milled-04.jpg",
+      "caption": "Offset arm plate",
+      "category": "Milled components"
     },
     {
-      "image": "/images/work-05.jpg",
-      "caption": "Square flange covers"
+      "image": "/images/work/milled-05.jpg",
+      "caption": "Slotted clamp block",
+      "category": "Milled components"
     },
     {
-      "image": "/images/work-06.jpg",
-      "caption": "Frame plates"
+      "image": "/images/work/milled-06.jpg",
+      "caption": "Clamp block, slot view",
+      "category": "Milled components"
     },
     {
-      "image": "/images/work-07.jpg",
-      "caption": "Plate with counterbored holes"
+      "image": "/images/work/milled-07.jpg",
+      "caption": "Angled drilled block",
+      "category": "Milled components"
     },
     {
-      "image": "/images/work-08.jpg",
-      "caption": "Machined blocks"
+      "image": "/images/work/milled-08.jpg",
+      "caption": "Guide block with channel",
+      "category": "Milled components"
     },
     {
-      "image": "/images/work-09.jpg",
-      "caption": "Ring plates"
+      "image": "/images/work/milled-09.jpg",
+      "caption": "Guide block, top view",
+      "category": "Milled components"
     },
     {
-      "image": "/images/work-10.jpg",
-      "caption": "Batch of turned and bored parts"
+      "image": "/images/work/milled-10.jpg",
+      "caption": "Drilled rail plate",
+      "category": "Milled components"
     },
     {
-      "image": "/images/work-11.jpg",
-      "caption": "Threaded pins"
+      "image": "/images/work/milled-11.jpg",
+      "caption": "Saddle plate, front view",
+      "category": "Milled components"
     },
     {
-      "image": "/images/work-12.jpg",
-      "caption": "Bearing housing"
+      "image": "/images/work/milled-12.jpg",
+      "caption": "Offset bracket block",
+      "category": "Milled components"
     },
     {
-      "image": "/images/work-13.jpg",
-      "caption": "Welded fabrication"
+      "image": "/images/work/milled-13.jpg",
+      "caption": "Wedge block with slots",
+      "category": "Milled components"
     },
     {
-      "image": "/images/work-14.jpg",
-      "caption": "Welded bracket"
+      "image": "/images/work/milled-14.jpg",
+      "caption": "Two-hole link block",
+      "category": "Milled components"
+    },
+    {
+      "image": "/images/work/milled-15.jpg",
+      "caption": "Compact milled bracket",
+      "category": "Milled components"
+    },
+    {
+      "image": "/images/work/milled-16.jpg",
+      "caption": "Compact milled bracket, rear view",
+      "category": "Milled components"
+    },
+    {
+      "image": "/images/work/milled-17.jpg",
+      "caption": "Angled heads with threaded bore",
+      "category": "Milled components"
+    },
+    {
+      "image": "/images/work/milled-18.jpg",
+      "caption": "Angled heads, side view",
+      "category": "Milled components"
+    },
+    {
+      "image": "/images/work/milled-19.jpg",
+      "caption": "Numbered block set",
+      "category": "Milled components"
+    },
+    {
+      "image": "/images/work/milled-20.jpg",
+      "caption": "Batch of stepped blocks",
+      "category": "Milled components"
+    },
+    {
+      "image": "/images/work/milled-21.jpg",
+      "caption": "Clamp jaw set",
+      "category": "Milled components"
+    },
+    {
+      "image": "/images/work/milled-22.jpg",
+      "caption": "Clamp jaws, matched batch",
+      "category": "Milled components"
+    },
+    {
+      "image": "/images/work/milled-23.jpg",
+      "caption": "Clamp jaws in a row",
+      "category": "Milled components"
+    },
+    {
+      "image": "/images/work/housing-01.jpg",
+      "caption": "Bearing housing",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-02.jpg",
+      "caption": "Bored saddle housing",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-03.jpg",
+      "caption": "Flanged bearing block",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-04.jpg",
+      "caption": "Round-top bearing plate",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-05.jpg",
+      "caption": "Bearing plate, front view",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-06.jpg",
+      "caption": "Gold anodised housings",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-07.jpg",
+      "caption": "Gold anodised housings, front view",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-08.jpg",
+      "caption": "Square bearing housing",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-09.jpg",
+      "caption": "Machined bearing carrier",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-10.jpg",
+      "caption": "Bearing carriers, pair",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-11.jpg",
+      "caption": "U-shaped housings",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-12.jpg",
+      "caption": "U-shaped housings, rear view",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-13.jpg",
+      "caption": "U-shaped housings, open view",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-14.jpg",
+      "caption": "U-shaped housings, front view",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-15.jpg",
+      "caption": "Bearing carriers, two views",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-16.jpg",
+      "caption": "Anodised bearing cradle",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-17.jpg",
+      "caption": "Bearing cradles, production batch",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/housing-18.jpg",
+      "caption": "Bearing cradles, full batch",
+      "category": "Housings and bearing blocks"
+    },
+    {
+      "image": "/images/work/bracket-01.jpg",
+      "caption": "Lug mounting bracket, black finish",
+      "category": "Brackets and mounts"
+    },
+    {
+      "image": "/images/work/bracket-02.jpg",
+      "caption": "Lug brackets, pair",
+      "category": "Brackets and mounts"
+    },
+    {
+      "image": "/images/work/bracket-03.jpg",
+      "caption": "Lug brackets, top view",
+      "category": "Brackets and mounts"
+    },
+    {
+      "image": "/images/work/bracket-04.jpg",
+      "caption": "Lug brackets, matched pair",
+      "category": "Brackets and mounts"
+    },
+    {
+      "image": "/images/work/bracket-05.jpg",
+      "caption": "Stepped mounting plates",
+      "category": "Brackets and mounts"
+    },
+    {
+      "image": "/images/work/bracket-06.jpg",
+      "caption": "Twin-finger bracket",
+      "category": "Brackets and mounts"
+    },
+    {
+      "image": "/images/work/bracket-07.jpg",
+      "caption": "Twin-finger bracket, black finish",
+      "category": "Brackets and mounts"
+    },
+    {
+      "image": "/images/work/bracket-08.jpg",
+      "caption": "Twin-finger bracket, side view",
+      "category": "Brackets and mounts"
+    },
+    {
+      "image": "/images/work/bracket-09.jpg",
+      "caption": "T-brackets, production batch",
+      "category": "Brackets and mounts"
+    },
+    {
+      "image": "/images/work/turned-01.jpg",
+      "caption": "Flanged tube",
+      "category": "Turned parts"
+    },
+    {
+      "image": "/images/work/turned-02.jpg",
+      "caption": "Flanged tube, top view",
+      "category": "Turned parts"
+    },
+    {
+      "image": "/images/work/turned-03.jpg",
+      "caption": "Flanged pillars, pair",
+      "category": "Turned parts"
+    },
+    {
+      "image": "/images/work/turned-04.jpg",
+      "caption": "Flanged pillars, set",
+      "category": "Turned parts"
+    },
+    {
+      "image": "/images/work/turned-05.jpg",
+      "caption": "Turned cylinders with flats",
+      "category": "Turned parts"
+    },
+    {
+      "image": "/images/work/turned-06.jpg",
+      "caption": "Bored flange rings",
+      "category": "Turned parts"
+    },
+    {
+      "image": "/images/work/turned-07.jpg",
+      "caption": "Drilled ring plates",
+      "category": "Turned parts"
+    },
+    {
+      "image": "/images/work/turned-08.jpg",
+      "caption": "Turned boss with lever arm",
+      "category": "Turned parts"
+    },
+    {
+      "image": "/images/work/turned-09.jpg",
+      "caption": "Threaded clevis",
+      "category": "Turned parts"
+    },
+    {
+      "image": "/images/work/turned-10.jpg",
+      "caption": "Castellated nut",
+      "category": "Turned parts"
+    },
+    {
+      "image": "/images/work/turned-11.jpg",
+      "caption": "Threaded pins",
+      "category": "Turned parts"
+    },
+    {
+      "image": "/images/work/gear-01.jpg",
+      "caption": "Spline gear with hex drive",
+      "category": "Gears and splined parts"
+    },
+    {
+      "image": "/images/work/gear-02.jpg",
+      "caption": "Spline gear, hex end",
+      "category": "Gears and splined parts"
+    },
+    {
+      "image": "/images/work/gear-03.jpg",
+      "caption": "Spline gear, side view",
+      "category": "Gears and splined parts"
+    },
+    {
+      "image": "/images/work/gear-04.jpg",
+      "caption": "Internal spline lever arm",
+      "category": "Gears and splined parts"
+    },
+    {
+      "image": "/images/work/gear-05.jpg",
+      "caption": "Spline lever arm, tall boss",
+      "category": "Gears and splined parts"
+    },
+    {
+      "image": "/images/work/gear-06.jpg",
+      "caption": "Spline lever arm",
+      "category": "Gears and splined parts"
+    },
+    {
+      "image": "/images/work/gear-07.jpg",
+      "caption": "Bored lever arm",
+      "category": "Gears and splined parts"
+    },
+    {
+      "image": "/images/work/gear-08.jpg",
+      "caption": "Splined sleeve and shaft",
+      "category": "Gears and splined parts"
+    },
+    {
+      "image": "/images/work/plate-01.jpg",
+      "caption": "Machined cover plate",
+      "category": "Plates and covers"
+    },
+    {
+      "image": "/images/work/plate-02.jpg",
+      "caption": "Machined cover plate, inside",
+      "category": "Plates and covers"
+    },
+    {
+      "image": "/images/work/plate-03.jpg",
+      "caption": "Finned heat sink plate",
+      "category": "Plates and covers"
+    },
+    {
+      "image": "/images/work/plate-04.jpg",
+      "caption": "Finned plate with pocket",
+      "category": "Plates and covers"
+    },
+    {
+      "image": "/images/work/plate-05.jpg",
+      "caption": "Machined enclosure base",
+      "category": "Plates and covers"
+    },
+    {
+      "image": "/images/work/plate-06.jpg",
+      "caption": "Plate with counterbored holes",
+      "category": "Plates and covers"
+    },
+    {
+      "image": "/images/work/plate-07.jpg",
+      "caption": "Multi-hole tooling plates",
+      "category": "Plates and covers"
+    },
+    {
+      "image": "/images/work/plate-08.jpg",
+      "caption": "Tooling plates, large batch",
+      "category": "Plates and covers"
+    },
+    {
+      "image": "/images/work/plate-09.jpg",
+      "caption": "Bored plates, batch",
+      "category": "Plates and covers"
+    },
+    {
+      "image": "/images/work/plate-10.jpg",
+      "caption": "Bored plate set",
+      "category": "Plates and covers"
+    },
+    {
+      "image": "/images/work/plate-11.jpg",
+      "caption": "Rectangular spacer frames",
+      "category": "Plates and covers"
+    },
+    {
+      "image": "/images/work/plate-12.jpg",
+      "caption": "Precision small parts kit",
+      "category": "Plates and covers"
+    },
+    {
+      "image": "/images/work/plate-13.jpg",
+      "caption": "Small parts, sorted batch",
+      "category": "Plates and covers"
+    },
+    {
+      "image": "/images/work/plate-14.jpg",
+      "caption": "Small parts with plastic components",
+      "category": "Plates and covers"
+    },
+    {
+      "image": "/images/work/welded-01.jpg",
+      "caption": "Welded bracket",
+      "category": "Welded fabrication"
+    },
+    {
+      "image": "/images/work/welded-02.jpg",
+      "caption": "Welded support fixture",
+      "category": "Welded fabrication"
+    },
+    {
+      "image": "/images/work/welded-03.jpg",
+      "caption": "Welded support fixture, top view",
+      "category": "Welded fabrication"
+    },
+    {
+      "image": "/images/work/welded-04.jpg",
+      "caption": "Welded support fixture, side view",
+      "category": "Welded fabrication"
+    },
+    {
+      "image": "/images/work/welded-05.jpg",
+      "caption": "Curved welded arm",
+      "category": "Welded fabrication"
+    },
+    {
+      "image": "/images/work/welded-06.jpg",
+      "caption": "Welded gusset stand",
+      "category": "Welded fabrication"
+    },
+    {
+      "image": "/images/work/welded-07.jpg",
+      "caption": "Welded bracket set",
+      "category": "Welded fabrication"
+    },
+    {
+      "image": "/images/work/welded-08.jpg",
+      "caption": "Welded frame with ring mounts",
+      "category": "Welded fabrication"
+    },
+    {
+      "image": "/images/work/handle-01.jpg",
+      "caption": "Handle and crank assembly",
+      "category": "Handles and assemblies"
+    },
+    {
+      "image": "/images/work/handle-02.jpg",
+      "caption": "Handle assembly, front view",
+      "category": "Handles and assemblies"
+    },
+    {
+      "image": "/images/work/handle-03.jpg",
+      "caption": "Handle assembly, grip end",
+      "category": "Handles and assemblies"
+    },
+    {
+      "image": "/images/work/handle-04.jpg",
+      "caption": "Moulded grip handle",
+      "category": "Handles and assemblies"
+    },
+    {
+      "image": "/images/work/handle-05.jpg",
+      "caption": "Moulded grip",
+      "category": "Handles and assemblies"
+    },
+    {
+      "image": "/images/work/handle-06.jpg",
+      "caption": "Moulded grip, side view",
+      "category": "Handles and assemblies"
+    },
+    {
+      "image": "/images/work/handle-07.jpg",
+      "caption": "Ring spanner",
+      "category": "Handles and assemblies"
+    },
+    {
+      "image": "/images/work/handle-08.jpg",
+      "caption": "Forked lever",
+      "category": "Handles and assemblies"
+    },
+    {
+      "image": "/images/work/handle-09.jpg",
+      "caption": "Forked lever, side view",
+      "category": "Handles and assemblies"
+    },
+    {
+      "image": "/images/work/handle-10.jpg",
+      "caption": "Lever cover",
+      "category": "Handles and assemblies"
+    },
+    {
+      "image": "/images/work/handle-11.jpg",
+      "caption": "Lever cover, inside view",
+      "category": "Handles and assemblies"
+    },
+    {
+      "image": "/images/work/handle-12.jpg",
+      "caption": "Hook end fitting",
+      "category": "Handles and assemblies"
+    },
+    {
+      "image": "/images/work/handle-13.jpg",
+      "caption": "Hook end fitting, flat view",
+      "category": "Handles and assemblies"
+    },
+    {
+      "image": "/images/work/handle-14.jpg",
+      "caption": "Small lever",
+      "category": "Handles and assemblies"
+    },
+    {
+      "image": "/images/work/handle-15.jpg",
+      "caption": "Small lever, top view",
+      "category": "Handles and assemblies"
     }
   ]
 }
