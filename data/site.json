@@ -1,8 +1,6 @@
 {
-  "hero1": "/images/hero-1.jpg",
-  "hero2": "/images/drill 2.jpeg",
-  "hero3": "/images/drill.jpeg",
+  "logo": "/images/logo.png",
+  "tuv": "/images/tuv.png",
   "owner": "/images/owner.jpg",
-  "logo": "/images/SS Engineers.jpeg",
-  "tuv": "/images/tuv.png"
+  "hero1": "/images/hero-1.jpg"
 }
