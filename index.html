@@ -2,289 +2,320 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<title>S S Engineers | Precision Machining, Dies, Moulds & Fixtures, Bhosari Pune</title>
+<title>S S Engineers | Precision Machining, Dies, Moulds &amp; Fixtures, Bhosari Pune</title>
+<meta name="claude:search" content="Website of S S Engineers, a precision machining company in Bhosari, Pune. Visitors browse machined parts by segment, see the workshop and customers, and send an enquiry by WhatsApp or email. Clean white manufacturing company site with studio-style part photos.">
 <meta name="description" content="S S Engineers, Bhosari, Pune. Precision machined components, dies, moulds and fixtures since 2016. VMC and CNC machining, prototype to production.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#F6F8FA;--card:#fff;--ink:#0B2233;--mute:#4D5F6D;--line:#D5DDE3;--navy:#0B2233;--blue:#0A5A8C;--blue2:#E5F0F7;--wa:#14803C;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Barlow,system-ui,sans-serif}
-h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0}
-h1{font-size:clamp(42px,8vw,76px);font-weight:700}
-h2{font-size:clamp(32px,5vw,44px);font-weight:700;margin-bottom:12px}
-h3{font-size:23px;font-weight:600;margin-bottom:6px}
-p{margin:0 0 14px}
+/* Shared */
+:root{color-scheme:light;--ink:#0B2233;--mute:#4A5B68;--line:#DCE3E8;--navy:#0B2233;--blue:#0A5A8C;--tint:#EEF3F6;--wa:#14803C;--pad:clamp(20px,4vw,72px);--logo-h:72px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--logo-h) + 28px)}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,3.6vw,56px)}
+h3{font-size:clamp(23px,1.7vw,28px);font-weight:600}
+p{margin:0}
 a{color:inherit}
-.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
-section{padding:60px 0}
-.alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.lead{color:var(--mute);max-width:62ch}
-header{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
-.logo{font:700 25px "Barlow Condensed",sans-serif;text-decoration:none;color:var(--navy);white-space:nowrap}
-.logo i{font-style:normal;color:var(--blue)}
-nav{display:flex;gap:18px;font-weight:500;font-size:15px;align-items:center}
-nav a{text-decoration:none;color:var(--mute)}
-nav a:hover{color:var(--ink)}
-@media(max-width:820px){nav a:not(.call){display:none}}
-.btn{display:inline-block;background:var(--blue);color:#fff;font:600 17px Barlow,sans-serif;padding:13px 22px;border-radius:4px;text-decoration:none;border:2px solid var(--blue);cursor:pointer}
-.btn.o{background:transparent;color:var(--blue)}
-.btn.wa{background:var(--wa);border-color:var(--wa)}
-.call{background:var(--navy);color:#fff!important;padding:8px 14px;border-radius:4px;font-weight:600}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #E39B1B;outline-offset:2px}
-.hero{display:grid;gap:36px;grid-template-columns:1.15fr .85fr;align-items:center;padding:52px 0 36px}
-@media(max-width:820px){.hero{grid-template-columns:1fr}}
-.hero p{color:var(--mute);font-size:19px;max-width:50ch;margin:16px 0 24px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.photo{margin:0;border:1px solid var(--line);background:var(--card);padding:8px}
-.photo img{width:100%;height:auto;display:block}
-.hero .photo img{aspect-ratio:5/4;object-fit:cover}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));background:var(--card);border:1px solid var(--line)}
-.stats div{padding:16px 20px;border-right:1px solid var(--line)}
-.stats div:last-child{border:0}
-.stats b{display:block;font:700 28px "Barlow Condensed",sans-serif;color:var(--blue)}
-.stats span{color:var(--mute);font-size:15px}
-.two{display:grid;gap:36px;grid-template-columns:1.2fr .8fr;align-items:start}
-@media(max-width:820px){.two{grid-template-columns:1fr}}
-.quote{border-left:4px solid var(--blue);padding:4px 0 4px 18px;font-size:20px;margin:20px 0 0;max-width:56ch}
-.owner{background:var(--card);border:1px solid var(--line);display:grid;grid-template-columns:130px 1fr;gap:16px;padding:16px;align-items:center}
-.owner img{width:130px;height:160px;object-fit:cover;object-position:top;display:block}
-.owner b{font:600 24px "Barlow Condensed",sans-serif;display:block}
-.owner small{color:var(--blue);font-weight:600;display:block;margin-bottom:6px}
-.owner p{font-size:15px;color:var(--mute);margin:0}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:24px}
-.card{background:var(--card);border:1px solid var(--line);padding:20px;border-top:4px solid var(--blue)}
-.alt .card{background:var(--bg)}
-.card p{margin:0;color:var(--mute);font-size:16px}
-.tw{overflow-x:auto;margin-top:22px;border:1px solid var(--line);background:var(--card)}
-table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
-th,td{padding:9px 14px;text-align:left;border-bottom:1px solid var(--line)}
-th{background:var(--blue2);font-weight:600}
-tr:last-child td{border:0}
-h3.t{margin-top:30px}
-.gal{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));margin-top:24px}
-.gal figure{margin:0;background:var(--card);border:1px solid var(--line)}
-.gal button{display:block;width:100%;padding:0;border:0;background:#222;cursor:zoom-in}
-.gal img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
-.gal figcaption{padding:8px 12px;font-size:15px}
-.shop{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
-.shop img{aspect-ratio:4/3}
-dialog{border:0;padding:0;background:transparent;max-width:94vw;max-height:94vh}
-dialog::backdrop{background:rgba(5,15,25,.85)}
-dialog img{max-width:94vw;max-height:90vh;display:block}
-.cust{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-top:24px}
-.cust div{background:var(--card);border:1px solid var(--line);padding:20px 12px;text-align:center;font:600 22px "Barlow Condensed",sans-serif;min-height:84px;display:flex;align-items:center;justify-content:center}
-form{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);padding:22px}
-.row{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+img{display:block;max-width:100%}
+.wrap{width:100%;max-width:1680px;margin:0 auto;padding-inline:var(--pad)}
+section{padding-block:clamp(60px,6.5vw,112px)}
+.lead{color:var(--mute);font-size:clamp(17px,1.2vw,20px);max-width:62ch;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;border:0;border-radius:6px;background:var(--blue);color:#fff;font:600 17px/1.2 Barlow,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#08486F}
+.btn.wa{background:var(--wa)}.btn.wa:hover{background:#0F6730}
+.btn.line{background:#fff;color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}.btn.line:hover{background:var(--tint)}
+.btn.white{background:#fff;color:var(--navy)}.btn.white:hover{background:var(--tint)}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+:focus-visible{outline:3px solid #E39B1B;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Header */
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:8px;max-width:none}
+.logo img{max-height:var(--logo-h);width:auto;max-width:260px}
+nav{display:flex;align-items:center;gap:clamp(18px,2.4vw,44px);font-weight:500;font-size:17px}
+nav a:not(.btn){text-decoration:none;padding:10px 0;border-bottom:2px solid transparent}
+nav a:not(.btn):hover{border-color:var(--blue)}
+#menu{display:none}
+@media(max-width:900px){
+:root{--pad:20px}
+.logo img{max-height:min(var(--logo-h),56px);max-width:160px}
+#menu{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;background:#fff;border:1px solid var(--line);border-radius:6px;font:600 16px Barlow,sans-serif;color:var(--ink)}
+nav{display:none;position:absolute;inset:100% 0 auto;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px}
+nav.open{display:flex}
+nav a:not(.btn){padding:13px 0;border-bottom:1px solid var(--line)}
+nav .btn{margin-top:16px}}
+
+/* Hero */
+.hero{position:relative;display:flex;align-items:center;min-height:min(calc(100svh - var(--logo-h) - 100px),820px);padding-block:64px;overflow:hidden}
+.hero>img{position:absolute;right:0;top:0;width:58%;height:100%;object-fit:cover;object-position:60% 40%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 42%);mask-image:linear-gradient(90deg,transparent,#000 42%)}
+.hero .wrap{position:relative}
+h1{font-size:clamp(44px,5.6vw,94px);max-width:11.5em;letter-spacing:-.01em}
+.hero p{font-size:clamp(18px,1.35vw,22px);color:var(--mute);max-width:44ch;margin:22px 0 30px}
+.facts{background:var(--navy);color:#fff}
+.facts .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 36px;padding-block:18px;font-weight:500}
+@media(min-width:901px){.facts .wrap{padding-right:190px}}
+.facts .tuv{display:flex;align-items:center;gap:12px}
+.facts .tuv img{height:46px;width:auto;background:#fff;border-radius:3px;padding:2px}
+@media(max-width:900px){
+.hero{flex-direction:column;align-items:stretch;min-height:0;padding:0 0 40px}
+.hero>img{position:static;width:100%;height:auto;aspect-ratio:4/3;object-position:50% 30%;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
+.facts .wrap{display:grid;grid-template-columns:1fr 1fr;font-size:16px}}
+
+/* Segments */
+.segs{display:grid;grid-template-columns:repeat(4,1fr);margin-top:36px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.segs button{display:flex;flex-direction:column;text-align:left;border:0;font:inherit;color:inherit;cursor:pointer;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 18px 22px;background:#fff}
+.segs img{width:100%;aspect-ratio:4/3;object-fit:contain}
+.segs b{font:600 clamp(20px,1.6vw,27px)/1.1 "Barlow Condensed",sans-serif;margin-top:12px}
+.segs span{color:var(--mute);font-size:16px}
+.segs button[aria-expanded=true]{box-shadow:inset 0 -5px 0 var(--blue)}
+.segs button:hover b{color:var(--blue);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+@media(max-width:900px){.segs{grid-template-columns:1fr 1fr}.segs button{padding:10px 12px 16px}}
+
+/* Gallery */
+#work{margin-top:36px;padding-top:28px;border-top:2px solid var(--navy);scroll-margin-top:0}
+.wh{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}
+.wh h3{font-size:clamp(28px,2.6vw,40px);outline:0}
+.wh .btn{flex:none}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:26px 22px}
+.gal figure{margin:0}
+.gal button{display:block;width:100%;padding:0;border:1px solid var(--line);background:#fff;cursor:zoom-in}
+.gal button:hover{border-color:var(--blue)}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:contain}
+.gal figcaption{padding-top:9px;font-weight:500;font-size:16px;line-height:1.35}
+.more{display:flex;justify-content:center;margin-top:36px}
+@media(max-width:600px){.gal{grid-template-columns:1fr 1fr;gap:18px 12px}.gal figcaption{font-size:15px}}
+
+/* What we do */
+#services{background:var(--tint)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(22px,2.6vw,48px);margin-top:40px}
+.svc h3{font-size:clamp(26px,2.2vw,36px);margin-bottom:10px}
+.svc p{font-size:clamp(17px,1.2vw,20px)}
+.svc p,.why p{color:var(--mute)}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(22px,2.6vw,48px);margin-top:44px;padding-top:30px;border-top:2px solid var(--navy)}
+.why h3{margin-bottom:4px}
+@media(max-width:900px){.svc{grid-template-columns:1fr}.why{grid-template-columns:1fr 1fr}}
+
+/* Shop */
+.shop{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;margin-top:36px}
+.shop>figure{margin:0;position:relative}
+.shop>figure img{width:100%;height:100%;object-fit:cover}
+.shopg{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+.shopg button{border:0;background:#fff}
+.shopg img{aspect-ratio:16/9;object-fit:cover}
+@media(max-width:900px){.shop{grid-template-columns:1fr}}
+
+/* Customers */
+#customers{padding-top:0}
+.cust{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(46%,210px),1fr));margin-top:32px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.cust div{display:flex;align-items:center;justify-content:center;text-align:center;min-height:172px;padding:24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font:600 clamp(20px,1.6vw,26px)/1.15 "Barlow Condensed",sans-serif}
+.cust img{max-height:112px;max-width:min(100%,190px);width:auto;height:auto}
+
+/* Enquiry */
+.band{background:var(--navy);color:#fff}
+.band .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,96px);align-items:start}
+.band .lead{color:#C3D2DC}
+ul.c{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:18px;font-size:18px}
+ul.c b{display:block;font-size:15px;font-weight:500;color:#A9BECB}
+form{display:grid;gap:16px;background:#fff;color:var(--ink);padding:clamp(20px,2.4vw,40px);border-radius:6px}
+.row{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+label{font-weight:600;font-size:16px;display:grid;gap:6px}
+input,textarea{font:inherit;font-weight:400;padding:12px;border:1px solid #8FA2AF;border-radius:6px;background:#fff;color:var(--ink);width:100%}
+#msg{color:#9A2B2B}#msg:empty{display:none}
+@media(max-width:900px){.band .two{grid-template-columns:1fr}}
 @media(max-width:560px){.row{grid-template-columns:1fr}}
-label{font-weight:600;font-size:15px;display:grid;gap:5px}
-input,textarea{font:inherit;padding:11px 12px;border:1px solid #9FB0BC;border-radius:4px;background:#fff;color:var(--ink);width:100%}
-ul.c{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:14px}
-ul.c b{display:block;font-size:14px;font-weight:500;color:var(--mute)}
-#msg{font-size:15px;color:#9A2B2B;min-height:1.3em}
-footer{background:var(--navy);color:#B9C8D3;padding:26px 0 90px;font-size:14px}
-.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;background:var(--wa);color:#fff;text-decoration:none;font-weight:600;padding:13px 18px;border-radius:99px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
-<style>
-body{background:linear-gradient(#E9F1F7,#F6F8FA 700px) no-repeat,#F6F8FA}
-header{background:rgba(255,255,255,.82);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(11,34,51,.08)}
-.logo img{height:38px;width:auto;display:block}
-.call{background:linear-gradient(135deg,#0B2233,#0A5A8C);border-radius:99px;padding:9px 18px}
-.btn{border-radius:12px;background:linear-gradient(135deg,#0A5A8C,#0C80BC);border:0;padding:14px 24px;box-shadow:0 8px 20px -8px rgba(10,90,140,.6);transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn.o{background:#fff;color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}
-.btn.wa{background:linear-gradient(135deg,#14803C,#1BA34F);box-shadow:0 8px 20px -8px rgba(20,128,60,.6)}
-.btn.light{background:#fff;color:var(--navy);box-shadow:none}
-h2:before{content:"";display:block;width:64px;height:10px;margin-bottom:14px;background:repeating-linear-gradient(115deg,var(--blue) 0 10px,transparent 10px 17px)}
-.herobg{position:relative}.herobg:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(10,90,140,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(10,90,140,.07) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:linear-gradient(#000 75%,transparent);mask-image:linear-gradient(#000 75%,transparent);pointer-events:none}
-.herobg .wrap{position:relative}
-.hero{padding:64px 0 56px;gap:40px}
-h1{letter-spacing:-.5px;text-wrap:balance;font-size:clamp(44px,8.4vw,80px)}
-.trust{display:flex;align-items:center;gap:12px;margin-top:26px;font-weight:600}
-.trust img{height:42px;width:auto}
-.collage{position:relative;height:440px}
-.collage img{position:absolute;object-fit:cover;box-shadow:0 24px 40px -18px rgba(11,34,51,.45);border:6px solid #fff}
-.c1{right:0;top:0;width:72%;height:400px;border-radius:28px 28px 110px 28px}
-.c2{left:0;top:34px;width:44%;height:170px;border-radius:22px}
-.c3{left:9%;bottom:6px;width:46%;height:180px;border-radius:22px 22px 22px 70px}
-.chip{position:absolute;right:14px;bottom:0;background:var(--navy);color:#fff;border-radius:16px;padding:12px 18px;font:700 26px/1 "Barlow Condensed",sans-serif;box-shadow:0 14px 24px -10px rgba(11,34,51,.6)}
-.chip small{display:block;font:500 13px Barlow,sans-serif;color:#A9C4D6;margin-top:3px}
-.stats{border-radius:18px;border:0;box-shadow:0 20px 40px -22px rgba(11,34,51,.35);position:relative}
-.stats div{border-right:1px solid var(--line)}
-.stats b{color:var(--navy);font-size:26px}
-section{padding:76px 0}
-.card{border-radius:16px;border:1px solid var(--line);border-top:1px solid var(--line);box-shadow:0 14px 28px -22px rgba(11,34,51,.5);position:relative;overflow:hidden;transition:transform .2s}
-.card:hover{transform:translateY(-4px)}
-.card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(var(--blue),#4FB3E6)}
-.owner{border-radius:20px;box-shadow:0 20px 40px -26px rgba(11,34,51,.5)}
-.owner img{border-radius:14px}
-.quote{border-image:linear-gradient(var(--blue),#4FB3E6) 1}
-.tw{border-radius:16px;box-shadow:0 14px 28px -24px rgba(11,34,51,.5)}
-th{background:linear-gradient(135deg,#0B2233,#0A5A8C);color:#fff}
-.gal{display:block;columns:3 230px;column-gap:14px}
-.gal figure{break-inside:avoid;margin:0 0 14px;border-radius:16px;overflow:hidden;position:relative;border:0}
-.gal button{overflow:hidden}
-.gal img{aspect-ratio:auto;height:auto;transition:transform .35s}
-.gal button:hover img{transform:scale(1.05)}
-.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;color:#fff;font-weight:600;background:linear-gradient(transparent,rgba(5,15,25,.78));pointer-events:none}
-.marq{overflow:hidden;margin-top:26px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.mt{display:flex;width:max-content;animation:mv 30s linear infinite}
-.mt div{margin-right:14px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:26px 34px;font:600 24px "Barlow Condensed",sans-serif;white-space:nowrap}
-@keyframes mv{to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){.mt{animation:none;flex-wrap:wrap;width:auto;row-gap:12px}.btn,.card{transition:none}}
-.band{background:linear-gradient(120deg,#0B2233,#0A5A8C);color:#fff;clip-path:polygon(0 0,100% 18%,100% 100%,0 100%);padding:78px 0 44px;margin-top:-1px}
-.band .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.band h2{margin:0 0 6px}.band h2:before{background:repeating-linear-gradient(115deg,#fff 0 10px,transparent 10px 17px)}.band p{margin:0;color:#C9DCE9}
-form{border-radius:20px;box-shadow:0 24px 44px -28px rgba(11,34,51,.5)}
-input,textarea{border-radius:10px}
-.call{white-space:nowrap}@media(min-width:900px) and (min-height:620px){#about,#services{min-height:calc(100vh - 62px);display:flex;flex-direction:column;justify-content:center}#about>.wrap,#services>.wrap{width:100%}}@media(max-width:520px){.call .n{display:none}.logo img{height:34px}}.flogo{height:34px;width:auto;filter:invert(1);margin-bottom:12px}
-@media(max-width:820px){.collage{height:380px}.c1{height:340px}.band{clip-path:polygon(0 0,100% 8%,100% 100%,0 100%)}}
-.mt div img{height:44px;width:auto;display:block}header .wrap{height:auto;min-height:62px;padding-top:8px;padding-bottom:8px}
-.logo img{height:auto;width:auto;max-height:var(--logo-h,72px);max-width:260px}
-@media(max-width:520px){.logo img{max-height:min(var(--logo-h,72px),54px);max-width:160px}}
-html{scroll-padding-top:calc(112px + env(safe-area-inset-top,0px))}
-@media(min-width:900px) and (min-height:620px){#about,#services{min-height:calc(100vh - 108px)}}
-.flogo{filter:none;background:#fff;padding:8px 12px;border-radius:12px;height:auto;max-height:64px;width:auto;max-width:240px}
+
+/* About */
+.about{display:grid;grid-template-columns:minmax(0,250px) 1fr;gap:clamp(32px,5vw,88px);align-items:start}
+.about figure{margin:0}
+.about figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.about figcaption{padding-top:12px;font-size:16px;color:var(--mute)}
+.about figcaption b{display:block;color:var(--ink);font:600 26px/1.2 "Barlow Condensed",sans-serif}
+.about .txt p{font-size:clamp(17px,1.25vw,21px);color:var(--mute);max-width:64ch;margin-top:18px}
+.about .txt .mission{color:var(--ink);font:600 clamp(24px,2.1vw,34px)/1.25 "Barlow Condensed",sans-serif;margin-top:28px;max-width:32em}
+@media(max-width:900px){.about{grid-template-columns:1fr}.about figure{order:2;max-width:220px}}
+
+/* Footer, floating button, photo viewer */
+footer{border-top:1px solid var(--line);padding:30px 0 96px;color:var(--mute);font-size:16px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px 48px;align-items:center;justify-content:space-between}
+footer img{max-height:64px;width:auto}
+footer nav{all:unset;display:flex;flex-wrap:wrap;gap:4px 24px}
+footer nav a:not(.btn){border:0;padding:8px 0}
+.fab{position:fixed;right:18px;bottom:18px;z-index:15;background:var(--wa);color:#fff;text-decoration:none;font-weight:600;padding:14px 20px;border-radius:99px;box-shadow:0 4px 14px rgba(11,34,51,.3)}
+dialog{border:0;padding:0;background:#fff;width:min(1200px,94vw);max-height:94vh;border-radius:6px;overflow:hidden}
+dialog::backdrop{background:rgba(8,22,34,.82)}
+dialog img{width:100%;max-height:calc(94vh - 72px);object-fit:contain}
+.bar{display:flex;align-items:center;gap:8px;padding:12px 14px;border-top:1px solid var(--line)}
+.bar p{flex:1;font-weight:600}
+.bar button{min-height:46px;padding:0 16px;border:1px solid #B8C5CE;border-radius:6px;background:#fff;color:var(--ink);font:600 16px Barlow,sans-serif;cursor:pointer}
 </style>
 </head>
-<body>
+<body id="top">
 <header><div class="wrap">
 <a class="logo" href="#top"><img data-site="logo" src="images/logo.png" alt="S S Engineers"></a>
-<nav><a href="#about">About</a><a href="#services">Services</a><a href="#work">Our work</a><a href="#customers">Customers</a><a class="call" data-tel href="tel:+919657914422">Call us<span class="n" data-num></span></a></nav>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="#products">Products</a><a href="#services">What we do</a><a href="#shop">Our shop</a><a href="#customers">Customers</a><a href="#about">About us</a><a class="btn" href="#enquiry">Contact us</a></nav>
 </div></header>
 
-<main id="top">
-<div class="herobg"><div class="wrap">
+<main>
 <div class="hero">
-<div>
-<h1>Precision machined components, dies, moulds and fixtures.</h1>
-<p>A full-time manufacturing company in Bhosari, Pune, with engineering and design, production and technical support under one roof. Making parts to customer drawings since 2016.</p>
-<div class="cta"><a class="btn" href="#enquiry">Get a quote</a><a class="btn wa" id="waHero" href="#">Chat on WhatsApp</a></div>
-<div class="trust"><img data-site="tuv" src="images/tuv.png" alt="TÜV Austria"><span>TÜV Austria certified</span></div>
-</div>
-<div class="collage">
-<img data-site="hero1" class="c1" src="images/hero-1.jpg" alt="VMC cutting tool machining with coolant">
-<img data-site="hero2" class="c2" src="images/hero-2.jpg" alt="Machined aluminium enclosure">
-<img data-site="hero3" class="c3" src="images/hero-3.jpg" alt="Bored housings">
-<div class="chip">Since 2016<small>Bhosari, Pune</small></div>
+<img data-site="hero1" src="images/hero-1.jpg" alt="VMC cutting tool machining with coolant">
+<div class="wrap">
+<h1>Precision machined components, dies, moulds and fixtures</h1>
+<p>Engineering, production and technical support under one roof in Bhosari, Pune. We have made parts to customer drawings since 2016.</p>
+<div class="cta"><a class="btn" href="#enquiry">Get a quote</a><a class="btn wa" data-wa href="#enquiry">Chat on WhatsApp</a></div>
 </div>
 </div>
-<div class="stats">
-<div><b>Since 2016</b><span>Precision machining</span></div>
-<div><b>VMC + CNC lathes</b><span>Mitsubishi M80, Fanuc Oi TF</span></div>
-<div><b>Prototype to production</b><span>One team, start to finish</span></div>
-<div><b>Pimpri Industrial Area</b><span>Bhosari, Pune</span></div>
-</div>
+<div class="facts"><div class="wrap">
+<div class="tuv"><img data-site="tuv" src="images/tuv.png" alt=""><span>TÜV Austria certified</span></div>
+<span>VMC and CNC lathes: Mitsubishi M80, Fanuc Oi TF</span>
+<span>Prototype to production</span>
+<span>Pimpri Industrial Area, Bhosari</span>
 </div></div>
 
-<section id="about"><div class="wrap two">
-<div>
-<h2>About S S Engineers</h2>
-<p class="lead">Founded in 2016, S S Engineers is a trusted name in precision machining, specialising in high-quality component manufacturing. With a focus on engineering excellence and customer satisfaction, we deliver reliable, accurate, custom-machined parts that meet diverse client needs.</p>
-<p class="quote">Our mission is to deliver high-precision components that exceed client expectations through technology, skilled craftsmanship and an unwavering commitment to quality and customer satisfaction.</p>
-</div>
-<div class="owner">
-<img data-site="owner" src="images/owner.jpg" alt="Mr. Sandesh Waghule">
-<div><b>Mr. Sandesh Waghule</b><small>Founder, Mechanical Engineer</small><p>Started the business at 19 while pursuing his diploma. Brings strong manufacturing expertise and drives growth through hands-on experience and strategic leadership.</p></div>
-</div>
-</div></section>
-
-<section id="services" class="alt"><div class="wrap">
-<h2>What we do</h2>
-<div class="grid">
-<div class="card"><h3>Machining of precise components</h3><p>VMC milling, CNC turning, drilling and milling, to the accuracy your drawing needs.</p></div>
-<div class="card"><h3>Design and customised engineering components</h3><p>Dies, moulds and fixtures designed and made to suit your application.</p></div>
-<div class="card"><h3>Prototype to production</h3><p>From a first sample to repeat batches, with one team handling both.</p></div>
-</div>
-<div class="grid">
-<div class="card"><h3>Trusted experts</h3><p>In precision component manufacturing.</p></div>
-<div class="card"><h3>High-quality machining</h3><p>Focused on accuracy and durability.</p></div>
-<div class="card"><h3>Engineering excellence</h3><p>Backed by advanced technology and expertise.</p></div>
-<div class="card"><h3>Customer-centric</h3><p>Tailored, reliable solutions.</p></div>
-</div>
-</div></section>
-
-<section id="work" class="alt"><div class="wrap">
-<h2>Our work</h2>
-<p class="lead">Machined, turned and fabricated parts from our shop. Tap a photo to enlarge.</p>
+<section id="products"><div class="wrap">
+<h2>What we make</h2>
+<p class="lead">Click a segment to see photos of the parts we have made.</p>
+<div class="segs" id="segs"></div>
+<div class="more" id="allRow"><button class="btn line" id="all" type="button">See all photos</button></div>
+<div id="work" hidden>
+<div class="wh"><h3 id="workT" tabindex="-1"></h3><button class="btn line" id="shut" type="button">Close photos</button></div>
 <div id="galWork" class="gal"></div>
+</div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<h2>What we do</h2>
+<div class="svc">
+<div><h3>Machining of precise components</h3><p>VMC milling, CNC turning, drilling and milling, to the accuracy your drawing needs.</p></div>
+<div><h3>Design and customised components</h3><p>Dies, moulds and fixtures designed and made to suit your application.</p></div>
+<div><h3>Prototype to production</h3><p>From a first sample to repeat batches, with one team handling both.</p></div>
+</div>
+<div class="why">
+<div><h3>Trusted experts</h3><p>In precision component manufacturing.</p></div>
+<div><h3>High-quality machining</h3><p>Focused on accuracy and durability.</p></div>
+<div><h3>Engineering excellence</h3><p>Backed by advanced technology and expertise.</p></div>
+<div><h3>Customer-centric</h3><p>Tailored, reliable solutions.</p></div>
+</div>
 </div></section>
 
 <section id="shop"><div class="wrap">
 <h2>Inside our shop</h2>
 <p class="lead">Marked walkways, machines in rows and a separate inspection area.</p>
-<div id="galShop" class="gal shop"></div>
+<div class="shop"><figure><img src="images/workshop.jpg" alt="Shop floor with VMC machines and marked walkways" loading="lazy"></figure><div id="galShop" class="gal shopg"></div></div>
 </div></section>
 
-<section id="customers" class="alt"><div class="wrap">
-<h2>Our valued customers</h2>
-<div class="marq"><div class="mt" id="custTrack"></div></div></div>
+<section id="customers"><div class="wrap">
+<h2>Our customers</h2>
+<div class="cust" id="cust"></div>
 </div></section>
 
-<div class="band"><div class="wrap"><div><h2>Have a drawing? Send it to us.</h2><p>Share the part, material and quantity. We will come back with a quote.</p></div><div class="cta"><a class="btn light" href="#enquiry">Get a quote</a><a class="btn wa" data-tel href="tel:+919657914422">Call us<span data-num></span></a></div></div></div>
-<section id="enquiry"><div class="wrap two">
+<section id="enquiry" class="band"><div class="wrap two">
 <div>
-<h2>Send an enquiry</h2>
-<p class="lead">Tell us what you need and attach your drawing in the chat or email. We will reply with a quote.</p>
+<h2>Have a drawing? Send it to us.</h2>
+<p class="lead">Tell us the part, material and quantity, and attach your drawing in the chat or email. We will reply with a quote.</p>
 <ul class="c">
-<li><b>Call</b><a data-tel data-numlink href="tel:+919657914422">Call us</a></li>
-<li><b>WhatsApp</b><a href="#" id="waLink">Chat on WhatsApp</a></li>
-<li><b>Email</b><a data-email data-show href="mailto:ssengineersbhosari@gmail.com">ssengineersbhosari@gmail.com</a></li>
-<li><b>Workshop</b>Plot No 111, FII Block, Pimpri Industrial Area, Bhosari, Pune 411018<br><a href="https://www.google.com/maps/search/?api=1&query=S+S+Engineers+Plot+111+FII+Block+Pimpri+Industrial+Area+Bhosari+Pune" target="_blank" rel="noopener">Open in Google Maps</a></li>
+<li><b>Call</b><a data-tel href="tel:+919657914422">Call us</a></li>
+<li><b>WhatsApp</b><a data-wa href="#enquiry">Chat on WhatsApp</a></li>
+<li><b>Email</b><a data-email href="mailto:ssengineersbhosari@gmail.com">ssengineersbhosari@gmail.com</a></li>
+<li><b>Workshop</b>Plot No 111, FII Block, Pimpri Industrial Area, Bhosari, Pune 411018<br><a href="https://www.google.com/maps/search/?api=1&amp;query=S+S+Engineers+Plot+111+FII+Block+Pimpri+Industrial+Area+Bhosari+Pune" target="_blank" rel="noopener">Open in Google Maps</a></li>
 </ul>
 </div>
 <form id="f" novalidate>
 <div class="row">
-<label>Your name<input name="name" autocomplete="name"></label>
-<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Your name<input id="f-name" name="name" autocomplete="name"></label>
+<label>Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
 </div>
-<label>Company<input name="co" autocomplete="organization"></label>
-<label>What do you need made?<textarea name="details" rows="4" placeholder="Part, material, quantity, tolerance"></textarea></label>
-<div class="cta"><button class="btn wa" type="button" id="sendWa">Send on WhatsApp</button><button class="btn o" type="button" id="sendMail">Send by email</button></div>
+<label>Company<input id="f-co" name="co" autocomplete="organization"></label>
+<label>What do you need made?<textarea id="f-details" name="details" rows="5" placeholder="Part, material, quantity, tolerance"></textarea></label>
 <div id="msg" role="status"></div>
+<div class="cta"><button class="btn wa" type="button" id="sendWa">Send on WhatsApp</button><button class="btn line" type="button" id="sendMail">Send by email</button></div>
 </form>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<figure><img data-site="owner" src="images/owner.jpg" alt="Mr. Sandesh Waghule" loading="lazy">
+<figcaption><b>Mr. Sandesh Waghule</b>Director, Mechanical Engineer. Started the business at 19 while pursuing his diploma, and leads it with hands-on manufacturing experience.</figcaption></figure>
+<div class="txt">
+<h2>About S S Engineers</h2>
+<p>Founded in 2016, S S Engineers is a trusted name in precision machining, specialising in high-quality component manufacturing. With a focus on engineering excellence and customer satisfaction, we deliver reliable, accurate, custom-machined parts that meet diverse client needs.</p>
+<p class="mission">Our mission is to deliver high-precision components that exceed client expectations through technology, skilled craftsmanship and an unwavering commitment to quality and customer satisfaction.</p>
+</div>
 </div></section>
 </main>
 
-<footer><div class="wrap"><img class="flogo" src="images/logo.png" alt="S S Engineers"><br>© S S Engineers, Plot No 111, FII Block, Pimpri Industrial Area, Bhosari, Pune 411018.</div></footer>
-<a class="fab" id="fab" href="#" aria-label="Chat on WhatsApp">WhatsApp</a>
-<dialog id="dlg"><img alt=""></dialog>
+<footer><div class="wrap"><img data-site="logo" src="images/logo.png" alt="S S Engineers"><span>© S S Engineers, Plot No 111, FII Block, Pimpri Industrial Area, Bhosari, Pune 411018</span><nav><a href="#products">Products</a><a href="#enquiry">Contact us</a><a href="#about">About us</a></nav></div></footer>
+<a class="fab" data-wa href="#enquiry" aria-label="Chat on WhatsApp">WhatsApp</a>
+<dialog id="dlg" aria-label="Photo viewer"><img alt=""><div class="bar"><p></p><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button><button type="button" id="close">Close</button></div></dialog>
 
 <script>
-var WA="919657914422",EMAIL="ssengineersbhosari@gmail.com";
-var base="https://wa.me/"+WA;
-["waHero","waLink","fab"].forEach(function(id){var e=document.getElementById(id);e.href=base+"?text="+encodeURIComponent("Hi S S Engineers, I’d like a quote for a machined part.");e.target="_blank";e.rel="noopener"});
-var dlg=document.getElementById("dlg");
-document.addEventListener("click",function(e){var b=e.target.closest(".gal button");if(!b)return;var i=b.querySelector("img");dlg.querySelector("img").src=i.src;dlg.querySelector("img").alt=i.alt;dlg.showModal()});
-dlg.onclick=function(){dlg.close()};
-function fx(p){return String(p||"").replace(/^\/+/,"")}
-function load(u){return fetch(u,{cache:"no-cache"}).then(function(r){return r.json()}).catch(function(){return {items:[]}})}
-function renderGal(id,u){load(u).then(function(d){var g=document.getElementById(id);(d.items||[]).forEach(function(it){var f=document.createElement("figure"),b=document.createElement("button"),i=document.createElement("img"),c=document.createElement("figcaption");b.type="button";i.src=fx(it.image);i.alt=it.caption||"";i.loading="lazy";c.textContent=it.caption||"";b.appendChild(i);f.appendChild(b);f.appendChild(c);g.appendChild(f)})})}
-renderGal("galWork","data/work.json");renderGal("galShop","data/shop.json");
-load("data/customers.json").then(function(d){var tr=document.getElementById("custTrack");for(var k=0;k<2;k++)(d.items||[]).forEach(function(it){var v=document.createElement("div");if(it.logo){var i=document.createElement("img");i.src=fx(it.logo);i.alt=it.name||"";v.appendChild(i)}else v.textContent=it.name;tr.appendChild(v)})});
-load("data/site.json").then(function(d){document.querySelectorAll("[data-site]").forEach(function(e){var v=d[e.getAttribute("data-site")];if(v)e.src=fx(v)})});
-load("data/settings.json").then(function(d){
- if(+d.logo_height>=30&&+d.logo_height<=160)document.documentElement.style.setProperty("--logo-h",(+d.logo_height)+"px");
- var ph=String(d.phone||"").replace(/\D/g,""),wa=String(d.whatsapp||"").replace(/\D/g,"")||ph,em=String(d.email||"").trim(),show=d.show_number===true;
- if(wa){WA=wa;base="https://wa.me/"+WA;["waHero","waLink","fab"].forEach(function(id){document.getElementById(id).href=base+"?text="+encodeURIComponent("Hi S S Engineers, I’d like a quote for a machined part.")})}
- if(em){EMAIL=em;document.querySelectorAll("[data-email]").forEach(function(e){e.href="mailto:"+em;if(e.hasAttribute("data-show"))e.textContent=em})}
- if(ph){var disp=(ph.length==12&&ph.slice(0,2)=="91")?"+91 "+ph.slice(2,7)+" "+ph.slice(7):"+"+ph;
-  document.querySelectorAll("[data-tel]").forEach(function(e){e.href="tel:+"+ph});
-  document.querySelectorAll("[data-num]").forEach(function(e){e.textContent=show?" "+disp:""});
-  document.querySelectorAll("[data-numlink]").forEach(function(e){e.textContent=show?disp:"Call us"})}
+{
+const $=id=>document.getElementById(id),all=s=>document.querySelectorAll(s);
+let WA="919657914422",EMAIL="ssengineersbhosari@gmail.com";
+const HELLO="Hi S S Engineers, I’d like a quote for a machined part.";
+const waLink=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const setWa=()=>all("[data-wa]").forEach(a=>{a.href=waLink(HELLO);a.target="_blank";a.rel="noopener"});
+setWa();
+/* The admin panel saves paths with a leading slash; drop it so they work at any address */
+const fx=p=>String(p||"").replace(/^\/+/,"");
+const load=u=>fetch(u,{cache:"no-cache"}).then(r=>r.json()).catch(()=>({items:[]}));
+const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+
+$("menu").onclick=()=>$("menu").setAttribute("aria-expanded",$("nav").classList.toggle("open"));
+$("nav").onclick=e=>{if(e.target.closest("a")){$("nav").classList.remove("open");$("menu").setAttribute("aria-expanded","false")}};
+
+/* Photo viewer */
+const dlg=$("dlg");let set=[],at=0;
+const show=i=>{at=(i+set.length)%set.length;const m=dlg.querySelector("img");m.src=fx(set[at].image);m.alt=set[at].caption||"";dlg.querySelector("p").textContent=set[at].caption||""};
+$("prev").onclick=()=>show(at-1);$("next").onclick=()=>show(at+1);$("close").onclick=()=>dlg.close();
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+dlg.onkeydown=e=>{if(e.key==="ArrowLeft")show(at-1);if(e.key==="ArrowRight")show(at+1)};
+const fig=(it,i,list,cap)=>{const b=el("button",{type:"button",onclick(){set=list;show(i);dlg.showModal()}},el("img",{src:fx(it.image),alt:it.caption||"",loading:"lazy"}));return el("figure",{},b,...(cap?[el("figcaption",{textContent:it.caption||""})]:[]))};
+
+/* Segments and gallery, both read from data/work.json */
+load("data/work.json").then(d=>{
+ const items=(d.items||[]).filter(i=>i.image),cats=[...new Set(items.map(i=>i.category).filter(Boolean))];
+ const by=c=>items.filter(i=>i.category===c);
+ /* "All" takes one part from each segment in turn, so the list opens with the full range */
+ const lanes=[...cats.map(by),items.filter(i=>!i.category)],mix=[];
+ for(let n=0;mix.length<items.length;n++)lanes.forEach(l=>l[n]&&mix.push(l[n]));
+ const tiles=cats.map(c=>{const n=by(c).length,b=el("button",{type:"button",onclick:()=>b.getAttribute("aria-expanded")==="true"?shut():pick(c,b)},el("img",{src:fx(by(c)[0].image),alt:""}),el("b",{textContent:c}),el("span",{textContent:"See "+n+(n===1?" photo":" photos")}));b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","work");return b});
+ let from=null;
+ const mark=b=>tiles.forEach(t=>t.setAttribute("aria-expanded",String(t===b)));
+ const pick=(c,b)=>{from=b;mark(b);const list=c?by(c):mix;
+  $("workT").textContent=(c||"All parts")+" ("+list.length+")";
+  $("galWork").replaceChildren(...list.map((it,i)=>fig(it,i,list,true)));
+  $("work").hidden=false;$("allRow").hidden=!c;$("work").scrollIntoView();$("workT").focus({preventScroll:true})};
+ const shut=()=>{$("work").hidden=true;$("allRow").hidden=false;mark(null);(from||$("all")).focus({preventScroll:true});$("products").scrollIntoView()};
+ $("segs").replaceChildren(...tiles);
+ $("all").textContent="See all "+items.length+" photos";
+ $("all").onclick=()=>pick("",$("all"));$("shut").onclick=shut;
 });
-function text(){var f=document.getElementById("f"),v=function(n){return f.elements[n].value.trim()};
- if(!v("name")||!v("phone")){document.getElementById("msg").textContent="Please enter your name and phone number.";return null}
- document.getElementById("msg").textContent="";
- return "Enquiry for S S Engineers\nName: "+v("name")+"\nPhone: "+v("phone")+"\nCompany: "+(v("co")||"-")+"\nDetails: "+(v("details")||"-")}
-document.getElementById("sendWa").onclick=function(){var t=text();if(t)window.open(base+"?text="+encodeURIComponent(t),"_blank")};
-document.getElementById("sendMail").onclick=function(){var t=text();if(t)location.href="mailto:"+EMAIL+"?subject="+encodeURIComponent("Quote enquiry")+"&body="+encodeURIComponent(t)};
+load("data/shop.json").then(d=>{const l=(d.items||[]).filter(i=>i.image);$("galShop").replaceChildren(...l.map((it,i)=>fig(it,i,l,false)))});
+load("data/customers.json").then(d=>$("cust").replaceChildren(...(d.items||[]).map(it=>el("div",{},it.logo?el("img",{src:fx(it.logo),alt:it.name||""}):it.name||""))));
+load("data/site.json").then(d=>all("[data-site]").forEach(e=>{const v=d[e.dataset.site];if(v)e.src=fx(v)}));
+load("data/settings.json").then(d=>{
+ if(+d.logo_height>=30&&+d.logo_height<=160)document.documentElement.style.setProperty("--logo-h",+d.logo_height+"px");
+ const ph=String(d.phone||"").replace(/\D/g,""),wa=String(d.whatsapp||"").replace(/\D/g,"")||ph,em=String(d.email||"").trim();
+ if(wa){WA=wa;setWa()}
+ if(em){EMAIL=em;all("[data-email]").forEach(e=>{e.href="mailto:"+em;e.textContent=em})}
+ if(ph){const n=ph.length===12&&ph.startsWith("91")?"+91 "+ph.slice(2,7)+" "+ph.slice(7):"+"+ph;all("[data-tel]").forEach(e=>{e.href="tel:+"+ph;e.textContent=d.show_number===true?n:"Call us"})}
+});
+
+/* Enquiry */
+const text=()=>{const v=n=>$("f").elements[n].value.trim();
+ if(!v("name")||!v("phone")){$("msg").textContent="Enter your name and phone number so we can reply.";$(v("name")?"f-phone":"f-name").focus();return null}
+ $("msg").textContent="";
+ return "Enquiry for S S Engineers\nName: "+v("name")+"\nPhone: "+v("phone")+"\nCompany: "+(v("co")||"-")+"\nDetails: "+(v("details")||"-")};
+$("f").onsubmit=e=>e.preventDefault();
+$("sendWa").onclick=()=>{const t=text();if(t)window.open(waLink(t),"_blank")};
+$("sendMail").onclick=()=>{const t=text();if(t)location.href="mailto:"+EMAIL+"?subject="+encodeURIComponent("Quote enquiry")+"&body="+encodeURIComponent(t)};
+}
 </script>
 </body>
 </html>

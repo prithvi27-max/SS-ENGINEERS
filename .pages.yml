@@ -18,9 +18,7 @@ content:
     type: file
     path: data/site.json
     fields:
-      - { name: hero1, label: "Top photo (big)", type: image }
-      - { name: hero2, label: "Top photo (small, left)", type: image }
-      - { name: hero3, label: "Top photo (small, bottom)", type: image }
+      - { name: hero1, label: "Top photo (big, at least 1400 px wide is best)", type: image }
       - { name: owner, label: Owner photo, type: image }
       - { name: logo, label: Company logo, type: image }
       - { name: tuv, label: TÜV badge, type: image }
@@ -36,6 +34,19 @@ content:
         fields:
           - { name: image, label: Photo, type: image }
           - { name: caption, label: Caption, type: string }
+          - name: category
+            label: Segment
+            type: select
+            options:
+              values:
+                - Milled components
+                - Housings and bearing blocks
+                - Brackets and mounts
+                - Turned parts
+                - Gears and splined parts
+                - Plates and covers
+                - Welded fabrication
+                - Handles and assemblies
   - name: shop
     label: Inside our shop photos
     type: file
